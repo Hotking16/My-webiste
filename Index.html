@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #1e293b;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .balance {
+      font-size: 32px;
+      margin-top: 10px;
+    }
+    .btn {
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #3b82f6;
+      color: white;
+    }
+    input {
+      padding: 10px;
+      width: 100%;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: none;
+    }
+    .login {
+      max-width: 300px;
+      margin: 100px auto;
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body><div id="loginPage" class="login">
+  <h2>Login</h2>
+  <input type="text" placeholder="Email">
+  <input type="password" placeholder="Password">
+  <button class="btn" onclick="login()">Login</button>
+</div><div id="dashboard" style="display:none;">
+  <header>Crypto Wallet</header>
+  <div class="container"><div class="card">
+  <h3>Your Balance</h3>
+  <div class="balance">π 1,245.67</div>
+</div>
+
+<div class="card">
+  <h3>Send</h3>
+  <input type="text" placeholder="Recipient Address">
+  <input type="number" placeholder="Amount">
+  <button class="btn" onclick="send()">Send</button>
+</div>
+
+<div class="card">
+  <h3>Receive</h3>
+  <p>Your Wallet Address:</p>
+  <p><b>GHSK-FAKE-ADDRESS-1234</b></p>
+</div>
+
+<div class="card">
+  <h3>Recent Transactions</h3>
+  <ul>
+    <li>+ π 200 received</li>
+    <li>- π 50 sent</li>
+    <li>+ π 500 received</li>
+  </ul>
+</div>
+
+  </div>
+</div><script>
+  function login() {
+    document.getElementById('loginPage').style.display = 'none';
+    document.getElementById('dashboard').style.display = 'block';
+  }
+
+  function send() {
+    alert('Transaction simulated!');
+  }
+</script></body>
+</html>
